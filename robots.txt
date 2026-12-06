@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emincansplanet-bot.github.io/corum-leblebisi-hediyelik/sitemap.xml
